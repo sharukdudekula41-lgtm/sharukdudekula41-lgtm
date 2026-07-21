@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Hi 👋, I'm Dudekula Sharukh
@@ -138,8 +137,9 @@ Currently seeking <strong>Front-End Developer</strong> and <strong>Full-Stack De
 
 | Project | Description | Tech Stack |
 |----------|-------------|------------|
-| 💼 **Job Foundation Application** | Developed a web application that helps users explore jobs, build resumes, and manage career opportunities with an interactive user interface. | HTML • CSS • Bootstrap • JavaScript • React.js • Python • Django • SQL |
-| 🍔 **Food Delivery Application** | Built a responsive food ordering application with restaurant listings, menu browsing, cart management, and order functionality. | HTML • CSS • Bootstrap • JavaScript • React.js • Python • Django • SQL |
+| 🌐 [**Portfolio Website**](https://future-code-showcase--dudekulasharuk0.replit.app/) | Personal showcase website displaying web applications, technical experience, and interactive UI components. | HTML • CSS • JavaScript • React.js |
+| 💼 [**Job Foundation Portal**](https://job-foundation-portal--sharukdudekula0.replit.app/jobs/3) | Developed a web application that helps users explore jobs, build resumes, and manage career opportunities with an interactive user interface. | HTML • CSS • Bootstrap • JavaScript • React.js • Python • Django • SQL |
+| 🍔 [**Food Fest App**](https://share.google/jUBD47wyljAzUbP0d) | Built a responsive food festival discovery application with event listings, interactive menus, and order browsing. | HTML • CSS • Bootstrap • JavaScript • React.js • Python • Django • SQL |
 
 ---
 
@@ -173,16 +173,20 @@ Currently seeking <strong>Front-End Developer</strong> and <strong>Full-Stack De
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/dudekula-sharukh9390691063?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://share.google/GrZPtfPWnuVbWe6mM" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="mailto:sharukdudekula77@gmail.com">
+<a href="mailto:sharukdudekula41@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="https://github.com/YourGitHubUsername" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://www.instagram.com/im_s.r.k_007?igsh=MTF1bWhibDc0YXFwdw==" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="https://x.com/SharukDude12667" target="_blank">
+<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white" />
 </a>
 
 </div>
@@ -191,9 +195,11 @@ Currently seeking <strong>Front-End Developer</strong> and <strong>Full-Stack De
 
 # 📞 Contact
 
-- 📧 Email: **sharukdudekula77@gmail.com**
+- 📧 Email: **sharukdudekula41@gmail.com**
 - 📱 Phone: **9390691063**
-- 💼 LinkedIn: **https://www.linkedin.com/in/dudekula-sharukh9390691063**
+- 🐙 GitHub: **[sharukdudekula41-lgtm](https://share.google/GrZPtfPWnuVbWe6mM)**
+- 📸 Instagram: **[@im_s.r.k_007](https://www.instagram.com/im_s.r.k_007?igsh=MTF1bWhibDc0YXFwdw==)**
+- 🐦 Twitter/X: **[@SharukDude12667](https://x.com/SharukDude12667)**
 
 ---
 
